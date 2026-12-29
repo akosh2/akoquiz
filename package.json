@@ -1,0 +1,1 @@
+{ "name": "akoquiz", "version": "1.0.0", "private": true, "type": "module", "license": "UNLICENSED", "scripts": { "test": "node --test", "start": "npx --yes serve ." } }
